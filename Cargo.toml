@@ -1,0 +1,27 @@
+[package]
+name = "world-mm"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "rust/lib.rs"
+
+[[bin]]
+name = "task-composition"
+path = "rust/main.rs"
+
+[[bin]]
+name = "limited-experience"
+path = "rust/limited.rs"
+
+[[bin]]
+name = "live-robot"
+path = "rust/live.rs"
+
+[[bin]]
+name = "active-learning"
+path = "rust/active_main.rs"
+
+[[bin]]
+name = "panda-controller"
+path = "rust/panda_controller.rs"

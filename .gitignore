@@ -1,0 +1,9 @@
+.venv/
+.venv-sim/
+__pycache__/
+outputs/
+data/
+checkpoints/
+vendor/
+.toolchain/
+target/
